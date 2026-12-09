@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FitTrack — Fitness Activity Tracker for Web Technologies Practical Examination" />
+  <title>FitTrack | Fitness Activity Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- ========== SIDEBAR ========== -->
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <div class="sidebar-brand-text">
+          <strong>FitTrack</strong>
+          <span>Activity Tracker</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-section-label">Dashboard</div>
+        <a href="#overview" class="nav-link active" data-section="overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+          Overview
+        </a>
+
+        <div class="nav-section-label">Examination Tasks</div>
+        <a href="#strings" class="nav-link" data-section="strings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+          String Manipulation
+        </a>
+        <a href="#arrays" class="nav-link" data-section="arrays">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/></svg>
+          Arrays &amp; Methods
+        </a>
+        <a href="#functions" class="nav-link" data-section="functions">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg>
+          Functions &amp; Calculations
+        </a>
+        <a href="#validation" class="nav-link" data-section="validation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Input &amp; Validation
+        </a>
+        <a href="#workouts" class="nav-link" data-section="workouts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="M13 7.5 19.5 1"/><path d="m17 3 4 4"/><path d="m6.5 12.5 5 5"/><path d="m9.5 9.5 5 5"/></svg>
+          Workout Registration
+        </a>
+        <a href="#objects" class="nav-link" data-section="objects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+          Objects &amp; Events
+        </a>
+        <a href="#stopwatch" class="nav-link" data-section="stopwatch">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M12 5V2"/></svg>
+          Stopwatch
+        </a>
+
+        <div class="nav-section-label">Student</div>
+        <a href="#directory" class="nav-link" data-section="directory">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg>
+          All Examination Tasks
+        </a>
+        <a href="#about" class="nav-link" data-section="about">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          About Student
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        Babak Gasimzade · SET C<br />
+        Web Technologies 2026/2027
+      </div>
+    </aside>
+
+    <!-- ========== MAIN ========== -->
+    <div class="main-area">
+      <header class="topbar">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <span class="topbar-brand">FitTrack</span>
+        <span class="topbar-date" id="currentDate" aria-live="polite"></span>
+
+        <div class="topbar-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <label for="globalSearch" class="sr-only">Live workout search</label>
+          <input type="search" id="globalSearch" placeholder="Search workouts…" autocomplete="off" />
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+            <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <div class="avatar" title="Babak Gasimzade" aria-label="Student profile Babak Gasimzade">BG</div>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+
+        <!-- ========== OVERVIEW ========== -->
+        <section id="overview" class="page-section active" aria-labelledby="overview-title">
+          <div class="welcome-banner">
+            <div>
+              <span class="section-badge">Dashboard</span>
+              <h2 id="overview-title">Welcome back, Babak</h2>
+              <p>Track workouts, monitor daily goals, and demonstrate all 30 examination tasks in one place.</p>
+            </div>
+            <div class="welcome-actions">
+              <button type="button" class="btn btn-primary" data-goto="workouts">Register Workout</button>
+              <button type="button" class="btn btn-ghost" data-goto="directory">View All Tasks</button>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                Total Workouts
+              </div>
+              <div class="stat-value" id="statTotalWorkouts">0</div>
+              <div class="stat-meta">From workout history</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                Total Duration
+              </div>
+              <div class="stat-value" id="statTotalDuration">0 min</div>
+              <div class="stat-meta">Sum of all sessions</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                Daily Steps
+              </div>
+              <div class="stat-value" id="statDailySteps">0</div>
+              <div class="stat-meta">Today's recorded steps</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                Goal Completion
+              </div>
+              <div class="stat-value" id="statGoalPercent">0%</div>
+              <div class="stat-meta">Target: 10,000 steps</div>
+            </div>
+          </div>
+
+          <div class="dash-grid">
+            <div class="card">
+              <h3 class="card-title">Weekly Activity</h3>
+              <p class="card-subtitle">Steps from workouts in the last 7 days</p>
+              <div class="chart-bars" id="weeklyChart" aria-label="Weekly activity chart"></div>
+            </div>
+            <div class="card">
+              <h3 class="card-title">Daily Step Progress</h3>
+              <p class="card-subtitle">Progress toward 10,000-step goal</p>
+              <div class="progress-ring-wrap">
+                <div class="progress-ring" aria-hidden="true">
+                  <svg viewBox="0 0 120 120">
+                    <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+                    <circle class="ring-fg" id="dashRingFg" cx="60" cy="60" r="52"
+                      stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+                  </svg>
+                  <div class="ring-label">
+                    <strong id="dashRingPercent">0%</strong>
+                    <span>of goal</span>
+                  </div>
+                </div>
+                <p class="text-muted" id="dashRingCaption">0 / 10,000 steps</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-grid-3">
+            <div class="card">
+              <h3 class="card-title">Quick Workout</h3>
+              <p class="card-subtitle">Fast registration shortcut</p>
+              <div class="form-group">
+                <label for="quickExercise">Exercise</label>
+                <select id="quickExercise" class="form-control">
+                  <option value="Running">Running</option>
+                  <option value="Walking">Walking</option>
+                  <option value="Boxing">Boxing</option>
+                  <option value="Cycling">Cycling</option>
+                  <option value="Swimming">Swimming</option>
+                  <option value="Weightlifting">Weightlifting</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="quickDuration">Minutes</label>
+                  <input type="number" id="quickDuration" class="form-control" min="1" placeholder="30" />
+                </div>
+                <div class="form-group">
+                  <label for="quickSteps">Steps</label>
+                  <input type="number" id="quickSteps" class="form-control" min="0" placeholder="3000" />
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary btn-block" id="quickRegisterBtn">Add Workout</button>
+            </div>
+
+            <div class="card">
+              <h3 class="card-title">Stopwatch Widget</h3>
+              <p class="card-subtitle">Quick session timer</p>
+              <div class="stopwatch-display" id="dashStopwatchDisplay">00:00:00</div>
+              <div class="stopwatch-controls">
+                <button type="button" class="btn btn-primary btn-sm" data-goto="stopwatch">Open Full Stopwatch</button>
+              </div>
+              <p class="stopwatch-status" id="dashStopwatchStatus">Synced with Task 29</p>
+            </div>
+
+            <div class="card">
+              <h3 class="card-title">Examination Tasks</h3>
+              <p class="card-subtitle"><span id="tasksImplementedCount">30</span> / 30 implemented</p>
+              <div class="progress-bar mb-12" aria-hidden="true">
+                <div class="progress-bar-fill" style="width: 100%"></div>
+              </div>
+              <div class="completion-list" id="dashTaskList"></div>
+              <button type="button" class="btn btn-ghost btn-sm mt-12" data-goto="directory">Open task directory</button>
+            </div>
+          </div>
+
+          <div class="card mt-16">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+              <div>
+                <h3 class="card-title" style="margin-bottom:0;">Recent Workouts</h3>
+                <p class="card-subtitle" style="margin-bottom:0;">Persisted with localStorage</p>
+              </div>
+              <button type="button" class="btn btn-danger btn-sm" id="resetDemoBtn">Reset Demo Data</button>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table" id="recentWorkoutsTable">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Exercise</th>
+                    <th>Duration</th>
+                    <th>Steps</th>
+                    <th>Date</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="recentWorkoutsBody">
+                  <tr><td colspan="6"><div class="empty-state"><p>No workouts yet. Register your first session.</p></div></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== SECTION A: STRINGS ========== -->
+        <section id="strings" class="page-section" aria-labelledby="strings-title">
+          <div class="section-header">
+            <span class="section-badge">Section A</span>
+            <h1 id="strings-title">String Manipulation</h1>
+            <p>Tasks 01–06 demonstrate JavaScript string and array methods for fitness-related text processing.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <!-- TASK 01 -->
+            <article class="task-card" id="task-01" data-task="01">
+              <div class="task-card-header">
+                <span class="task-badge">01</span>
+                <div>
+                  <h3>Reverse Activity Name</h3>
+                  <p class="task-requirement">Accept a workout activity name and display it in reverse order. Example: Running → gninnuR. Use JavaScript string and array methods.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t01-input">Activity name</label>
+                  <input type="text" id="t01-input" class="form-control" placeholder="e.g. Running" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t01-run">Reverse</button>
+                  <button type="button" class="btn btn-ghost" id="t01-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t01-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 01 — Reverse Activity Name
+function reverseActivityName(name) {
+  return name.split("").reverse().join("");
+}</pre>
+                </details>
+              </div>
+            </article>
+
+            <!-- TASK 02 -->
+            <article class="task-card" id="task-02" data-task="02">
+              <div class="task-card-header">
+                <span class="task-badge">02</span>
+                <div>
+                  <h3>Extract Characters</h3>
+                  <p class="task-requirement">Extract the second, fourth, and sixth characters from an entered activity name. Handle names shorter than six characters gracefully.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t02-input">Activity name</label>
+                  <input type="text" id="t02-input" class="form-control" placeholder="e.g. Weightlifting" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t02-run">Extract</button>
+                  <button type="button" class="btn btn-ghost" id="t02-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t02-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 02 — Extract Characters (positions 2, 4, 6 → indexes 1, 3, 5)
+const chars = [1, 3, 5].map((i) => name[i] ?? "(missing)");</pre>
+                </details>
+              </div>
+            </article>
+
+            <!-- TASK 03 -->
+            <article class="task-card" id="task-03" data-task="03">
+              <div class="task-card-header">
+                <span class="task-badge">03</span>
+                <div>
+                  <h3>Longest Word</h3>
+                  <p class="task-requirement">Find and display the longest word in a fitness motivation sentence. Handle punctuation, empty input, and multiple spaces.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t03-input">Motivation sentence</label>
+                  <textarea id="t03-input" class="form-control" placeholder="Consistency beats intensity every single day!"></textarea>
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t03-run">Find Longest</button>
+                  <button type="button" class="btn btn-ghost" id="t03-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t03-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 03 — Longest Word
+const cleaned = sentence.replace(/[^\w\s']/g, " ");
+const words = cleaned.split(/\s+/).filter(Boolean);
+const longest = words.reduce((best, word) =>
+  word.length > best.length ? word : best
+);</pre>
+                </details>
+              </div>
+            </article>
+
+            <!-- TASK 04 -->
+            <article class="task-card" id="task-04" data-task="04">
+              <div class="task-card-header">
+                <span class="task-badge">04</span>
+                <div>
+                  <h3>Toggle Letter Case</h3>
+                  <p class="task-requirement">Toggle all letters between uppercase and lowercase. Example: Fitness → fITNESS. Preserve numbers, spaces, and punctuation.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t04-input">Text</label>
+                  <input type="text" id="t04-input" class="form-control" placeholder="e.g. Fitness 2026!" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t04-run">Toggle Case</button>
+                  <button type="button" class="btn btn-ghost" id="t04-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t04-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 04 — Toggle Letter Case
+[...text].map((ch) => {
+  if (/[A-Z]/.test(ch)) return ch.toLowerCase();
+  if (/[a-z]/.test(ch)) return ch.toUpperCase();
+  return ch; // preserve numbers, spaces, punctuation
+}).join("");</pre>
+                </details>
+              </div>
+            </article>
+
+            <!-- TASK 05 -->
+            <article class="task-card" id="task-05" data-task="05">
+              <div class="task-card-header">
+                <span class="task-badge">05</span>
+                <div>
+                  <h3>Search Exercise</h3>
+                  <p class="task-requirement">Search for an exercise name in a workout description and display its location using indexOf() (or equivalent). Case-insensitive. Index starts at zero. Indicate when not found.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t05-haystack">Workout description</label>
+                  <textarea id="t05-haystack" class="form-control" placeholder="Today I completed boxing and swimming drills."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="t05-needle">Exercise to find</label>
+                  <input type="text" id="t05-needle" class="form-control" placeholder="e.g. boxing" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t05-run">Search</button>
+                  <button type="button" class="btn btn-ghost" id="t05-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t05-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 05 — Search Exercise (case-insensitive indexOf)
+const index = description.toLowerCase().indexOf(exercise.toLowerCase());
+// Index starts at 0. -1 means not found.</pre>
+                </details>
+              </div>
+            </article>
+
+            <!-- TASK 06 -->
+            <article class="task-card" id="task-06" data-task="06">
+              <div class="task-card-header">
+                <span class="task-badge">06</span>
+                <div>
+                  <h3>Text Statistics</h3>
+                  <p class="task-requirement">Count words, characters, and special symbols in a workout description. Spaces count as characters but not as special symbols. Special symbols = characters other than letters, digits, and whitespace.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t06-input">Workout description</label>
+                  <textarea id="t06-input" class="form-control" placeholder="HIIT session: 5 rounds @ 90% effort!"></textarea>
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t06-run">Analyse</button>
+                  <button type="button" class="btn btn-ghost" id="t06-reset">Reset</button>
+                </div>
+                <div class="stat-mini-grid" id="t06-stats" hidden>
+                  <div class="stat-mini"><div class="value" id="t06-words">0</div><div class="label">Words</div></div>
+                  <div class="stat-mini"><div class="value" id="t06-chars">0</div><div class="label">Characters</div></div>
+                  <div class="stat-mini"><div class="value" id="t06-symbols">0</div><div class="label">Special Symbols</div></div>
+                </div>
+                <div class="result-panel" id="t06-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 06 — Text Statistics
+const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+const chars = text.length;
+const symbols = (text.match(/[^a-zA-Z0-9\s]/g) || []).length;</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== SECTION B: ARRAYS ========== -->
+        <section id="arrays" class="page-section" aria-labelledby="arrays-title">
+          <div class="section-header">
+            <span class="section-badge">Section B</span>
+            <h1 id="arrays-title">Arrays &amp; Methods</h1>
+            <p>Tasks 07–14 cover array creation, indexing, prompts, merging, map, Math.min/max, and splice.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <article class="task-card" id="task-07" data-task="07">
+              <div class="task-card-header">
+                <span class="task-badge">07</span>
+                <div>
+                  <h3>Workout Activities Array</h3>
+                  <p class="task-requirement">Create an array containing five workout activities and display all elements. Initial: Running, Boxing, Swimming, Cycling, Weightlifting.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t07-run">Display Array</button>
+                  <button type="button" class="btn btn-ghost" id="t07-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t07-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 07
+const activities = ["Running", "Boxing", "Swimming", "Cycling", "Weightlifting"];</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-08" data-task="08">
+              <div class="task-card-header">
+                <span class="task-badge">08</span>
+                <div>
+                  <h3>Third Activity</h3>
+                  <p class="task-requirement">Display the workout activity at the third position using array indexing.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t08-run">Show Third</button>
+                  <button type="button" class="btn btn-ghost" id="t08-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t08-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 08 — Third position = index 2
+const third = activities[2];</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-09" data-task="09">
+              <div class="task-card-header">
+                <span class="task-badge">09</span>
+                <div>
+                  <h3>Popup Activity Input</h3>
+                  <p class="task-requirement">Enter activity names using native prompt() popups. Allow multiple activities. Display the resulting array and its final element. Handle cancelled and empty inputs.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <p class="hint mb-12">Click Start to open prompt dialogs. Cancel or leave empty to finish entering activities.</p>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t09-run">Start Prompts</button>
+                  <button type="button" class="btn btn-ghost" id="t09-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t09-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 09 — prompt() loop
+while (true) {
+  const value = prompt("Enter activity (Cancel/empty to finish):");
+  if (value === null || value.trim() === "") break;
+  list.push(value.trim());
+}
+const last = list[list.length - 1];</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-10" data-task="10">
+              <div class="task-card-header">
+                <span class="task-badge">10</span>
+                <div>
+                  <h3>Merge Activity Arrays</h3>
+                  <p class="task-requirement">Create two arrays (morning and evening activities). Merge with concat() or the spread operator. Display originals and merged array.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t10-run">Merge Arrays</button>
+                  <button type="button" class="btn btn-ghost" id="t10-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t10-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 10
+const morning = ["Yoga", "Running", "Stretching"];
+const evening = ["Boxing", "Cycling", "Cool-down"];
+const merged = morning.concat(evening);
+// or: [...morning, ...evening]</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-11" data-task="11">
+              <div class="task-card-header">
+                <span class="task-badge">11</span>
+                <div>
+                  <h3>Increase Workout Duration</h3>
+                  <p class="task-requirement">Use map() to increase every recorded workout duration by 10 minutes. Display original and updated durations side by side.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t11-input">Durations (comma-separated minutes)</label>
+                  <input type="text" id="t11-input" class="form-control" value="30, 45, 20, 60" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t11-run">Increase by 10</button>
+                  <button type="button" class="btn btn-ghost" id="t11-reset">Reset</button>
+                </div>
+                <div class="side-by-side" id="t11-compare" hidden></div>
+                <div class="result-panel" id="t11-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 11
+const updated = durations.map((d) => d + 10);</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-12" data-task="12">
+              <div class="task-card-header">
+                <span class="task-badge">12</span>
+                <div>
+                  <h3>Maximum and Minimum Duration</h3>
+                  <p class="task-requirement">Find max and min workout duration from an array using Math.max() and Math.min() with the spread operator.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t12-input">Durations (comma-separated)</label>
+                  <input type="text" id="t12-input" class="form-control" value="25, 40, 15, 90, 55" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t12-run">Find Min/Max</button>
+                  <button type="button" class="btn btn-ghost" id="t12-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t12-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 12
+const max = Math.max(...durations);
+const min = Math.min(...durations);</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-13" data-task="13">
+              <div class="task-card-header">
+                <span class="task-badge">13</span>
+                <div>
+                  <h3>Insert Workout</h3>
+                  <p class="task-requirement">Use splice() to insert a new workout into the schedule. Enter a workout name and select insertion position. Display the updated schedule.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <p class="hint mb-12">Current schedule starts as: Running, Boxing, Swimming, Cycling, Weightlifting</p>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="t13-name">Workout name</label>
+                    <input type="text" id="t13-name" class="form-control" placeholder="e.g. Pilates" />
+                  </div>
+                  <div class="form-group">
+                    <label for="t13-pos">Insert at position (1-based)</label>
+                    <input type="number" id="t13-pos" class="form-control" min="1" value="3" />
+                  </div>
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t13-run">Insert with splice()</button>
+                  <button type="button" class="btn btn-ghost" id="t13-reset">Reset Schedule</button>
+                </div>
+                <div class="result-panel" id="t13-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 13
+schedule.splice(index, 0, workoutName);</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-14" data-task="14">
+              <div class="task-card-header">
+                <span class="task-badge">14</span>
+                <div>
+                  <h3>Delete Consecutive Activities</h3>
+                  <p class="task-requirement">Use splice() to delete two consecutive activities. Select starting position. Display removed activities and updated schedule. Prevent invalid positions.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <p class="hint mb-12">Schedule: Running, Boxing, Swimming, Cycling, Weightlifting</p>
+                <div class="form-group">
+                  <label for="t14-pos">Start position to delete (1-based)</label>
+                  <input type="number" id="t14-pos" class="form-control" min="1" value="2" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t14-run">Delete Two</button>
+                  <button type="button" class="btn btn-ghost" id="t14-reset">Reset Schedule</button>
+                </div>
+                <div class="result-panel" id="t14-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 14
+const removed = schedule.splice(startIndex, 2);</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== SECTION C: FUNCTIONS ========== -->
+        <section id="functions" class="page-section" aria-labelledby="functions-title">
+          <div class="section-header">
+            <span class="section-badge">Section C</span>
+            <h1 id="functions-title">Functions &amp; Calculations</h1>
+            <p>Tasks 15–19 implement dedicated functions for calculation, duration conversion, and step goals.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <article class="task-card" id="task-15" data-task="15">
+              <div class="task-card-header">
+                <span class="task-badge">15</span>
+                <div>
+                  <h3>Fitness Calculator</h3>
+                  <p class="task-requirement">Functional calculator supporting addition, subtraction, multiplication, and division. Dedicated JavaScript functions. Handle invalid numbers and division by zero.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="t15-a">First number</label>
+                    <input type="text" id="t15-a" class="form-control" placeholder="12" />
+                  </div>
+                  <div class="form-group">
+                    <label for="t15-b">Second number</label>
+                    <input type="text" id="t15-b" class="form-control" placeholder="4" />
+                  </div>
+                </div>
+                <div class="calc-ops" id="t15-ops">
+                  <button type="button" class="btn btn-secondary" data-op="add">+</button>
+                  <button type="button" class="btn btn-secondary" data-op="sub">−</button>
+                  <button type="button" class="btn btn-secondary" data-op="mul">×</button>
+                  <button type="button" class="btn btn-secondary" data-op="div">÷</button>
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-ghost" id="t15-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t15-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 15
+function add(a, b) { return a + b; }
+function subtract(a, b) { return a - b; }
+function multiply(a, b) { return a * b; }
+function divide(a, b) {
+  if (b === 0) throw new Error("Division by zero is not allowed.");
+  return a / b;
+}</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-16" data-task="16">
+              <div class="task-card-header">
+                <span class="task-badge">16</span>
+                <div>
+                  <h3>Total Exercise Duration</h3>
+                  <p class="task-requirement">Function to calculate total exercise duration in minutes. Accept multiple durations and sum with reduce().</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t16-input">Durations (comma-separated minutes)</label>
+                  <input type="text" id="t16-input" class="form-control" value="30, 45, 20, 15" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t16-run">Calculate Total</button>
+                  <button type="button" class="btn btn-ghost" id="t16-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t16-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 16
+function totalDuration(minutes) {
+  return minutes.reduce((sum, n) => sum + n, 0);
+}</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-17" data-task="17">
+              <div class="task-card-header">
+                <span class="task-badge">17</span>
+                <div>
+                  <h3>Duration Converter</h3>
+                  <p class="task-requirement">Convert workout duration from minutes into hours and minutes. Example: 135 → 2 hours 15 minutes. Use Math.floor() and remainder operator.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t17-input">Duration in minutes</label>
+                  <input type="number" id="t17-input" class="form-control" value="135" min="0" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t17-run">Convert</button>
+                  <button type="button" class="btn btn-ghost" id="t17-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t17-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 17
+const hours = Math.floor(totalMinutes / 60);
+const minutes = totalMinutes % 60;</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-18" data-task="18">
+              <div class="task-card-header">
+                <span class="task-badge">18</span>
+                <div>
+                  <h3>Daily Step Target</h3>
+                  <p class="task-requirement">Determine whether the user achieved a daily target of 10,000 steps. Show current, target, remaining, percentage, progress bar, and status.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t18-steps">Current steps</label>
+                  <input type="number" id="t18-steps" class="form-control" value="7500" min="0" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t18-run">Check Goal</button>
+                  <button type="button" class="btn btn-ghost" id="t18-reset">Reset</button>
+                </div>
+                <div class="progress-bar mt-16" id="t18-bar-wrap" hidden>
+                  <div class="progress-bar-fill" id="t18-bar" style="width:0%"></div>
+                </div>
+                <div class="result-panel" id="t18-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 18
+function checkStepTarget(current, target = 10000) {
+  const remaining = Math.max(target - current, 0);
+  const percent = Math.min((current / target) * 100, 100);
+  return { current, target, remaining, percent, achieved: current >= target };
+}</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-19" data-task="19">
+              <div class="task-card-header">
+                <span class="task-badge">19</span>
+                <div>
+                  <h3>Weekly Average Steps</h3>
+                  <p class="task-requirement">Calculate average steps over seven days. Seven numeric inputs (Monday–Sunday). Display total, daily average, and weekly chart.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="week-inputs" id="t19-inputs">
+                  <div class="form-group"><label for="t19-mon">Mon</label><input type="number" id="t19-mon" class="form-control" value="8000" min="0" /></div>
+                  <div class="form-group"><label for="t19-tue">Tue</label><input type="number" id="t19-tue" class="form-control" value="9500" min="0" /></div>
+                  <div class="form-group"><label for="t19-wed">Wed</label><input type="number" id="t19-wed" class="form-control" value="7200" min="0" /></div>
+                  <div class="form-group"><label for="t19-thu">Thu</label><input type="number" id="t19-thu" class="form-control" value="11000" min="0" /></div>
+                  <div class="form-group"><label for="t19-fri">Fri</label><input type="number" id="t19-fri" class="form-control" value="6800" min="0" /></div>
+                  <div class="form-group"><label for="t19-sat">Sat</label><input type="number" id="t19-sat" class="form-control" value="12000" min="0" /></div>
+                  <div class="form-group"><label for="t19-sun">Sun</label><input type="number" id="t19-sun" class="form-control" value="5000" min="0" /></div>
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t19-run">Calculate Average</button>
+                  <button type="button" class="btn btn-ghost" id="t19-reset">Reset</button>
+                </div>
+                <div class="chart-bars mt-16" id="t19-chart" hidden></div>
+                <div class="result-panel" id="t19-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 19
+function weeklyAverage(days) {
+  const total = days.reduce((s, n) => s + n, 0);
+  return { total, average: total / days.length };
+}</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== SECTION D: VALIDATION ========== -->
+        <section id="validation" class="page-section" aria-labelledby="validation-title">
+          <div class="section-header">
+            <span class="section-badge">Section D</span>
+            <h1 id="validation-title">Input &amp; Validation</h1>
+            <p>Tasks 20–23 focus on prompt-based input, regex validation, and numeric range checks.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <article class="task-card" id="task-20" data-task="20">
+              <div class="task-card-header">
+                <span class="task-badge">20</span>
+                <div>
+                  <h3>Six-Digit User ID</h3>
+                  <p class="task-requirement">Native prompt() accepting a user ID with exactly six numeric digits. Regex /^\d{6}$/. Preserve leading zeros. Handle cancellation.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t20-run">Enter User ID</button>
+                  <button type="button" class="btn btn-ghost" id="t20-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t20-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 20
+const idPattern = /^\d{6}$/;
+if (idPattern.test(userId)) { /* success — keep as string */ }</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-21" data-task="21">
+              <div class="task-card-header">
+                <span class="task-badge">21</span>
+                <div>
+                  <h3>Popup Arithmetic or Concatenation</h3>
+                  <p class="task-requirement">Accept two values via prompt(). If both numeric → arithmetic (+ − × ÷). If both nonnumeric strings → concatenate. Mixed → validation message. Handle empty, cancel, division by zero.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t21-run">Start Dual Prompt</button>
+                  <button type="button" class="btn btn-ghost" id="t21-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t21-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 21
+const bothNumeric = isNumeric(a) && isNumeric(b);
+const bothStrings = !isNumeric(a) && !isNumeric(b);
+if (bothNumeric) { /* arithmetic */ }
+else if (bothStrings) { return a + b; }
+else { /* mixed validation error */ }</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-22" data-task="22">
+              <div class="task-card-header">
+                <span class="task-badge">22</span>
+                <div>
+                  <h3>Workout Duration Validation</h3>
+                  <p class="task-requirement">Validate that workout duration contains numeric data, is finite, and is greater than zero. Clear validation feedback.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t22-input">Duration (minutes)</label>
+                  <input type="text" id="t22-input" class="form-control" placeholder="e.g. 45" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t22-run">Validate</button>
+                  <button type="button" class="btn btn-ghost" id="t22-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t22-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 22
+const n = Number(value);
+const valid = Number.isFinite(n) && n > 0;</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-23" data-task="23">
+              <div class="task-card-header">
+                <span class="task-badge">23</span>
+                <div>
+                  <h3>Age Validation</h3>
+                  <p class="task-requirement">Validate age between 16 and 100 inclusive. Reject empty, nonnumeric, decimals, and out-of-range values.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t23-input">Age</label>
+                  <input type="text" id="t23-input" class="form-control" placeholder="e.g. 22" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t23-run">Validate Age</button>
+                  <button type="button" class="btn btn-ghost" id="t23-reset">Reset</button>
+                </div>
+                <div class="result-panel" id="t23-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 23
+const age = Number(value);
+const valid = Number.isInteger(age) && age >= 16 && age <= 100;</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== SECTION E: WORKOUTS ========== -->
+        <section id="workouts" class="page-section" aria-labelledby="workouts-title">
+          <div class="section-header">
+            <span class="section-badge">Section E</span>
+            <h1 id="workouts-title">Workout Registration</h1>
+            <p>Tasks 24–26: form design, result display with localStorage, and full client-side validation.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <article class="task-card" id="task-24" data-task="24">
+              <div class="task-card-header">
+                <span class="task-badge">24–26</span>
+                <div>
+                  <h3>Workout Registration Form</h3>
+                  <p class="task-requirement">Task 24: registration form. Task 25: display submitted info + history table + localStorage. Task 26: prevent invalid submission with inline errors via preventDefault().</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <form id="workoutForm" novalidate>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="wf-name">User name</label>
+                      <input type="text" id="wf-name" name="userName" class="form-control" autocomplete="name" />
+                      <div class="field-error" id="wf-name-error"></div>
+                    </div>
+                    <div class="form-group">
+                      <label for="wf-exercise">Exercise type</label>
+                      <select id="wf-exercise" name="exerciseType" class="form-control">
+                        <option value="">Select exercise…</option>
+                        <option value="Running">Running</option>
+                        <option value="Walking">Walking</option>
+                        <option value="Boxing">Boxing</option>
+                        <option value="Cycling">Cycling</option>
+                        <option value="Swimming">Swimming</option>
+                        <option value="Weightlifting">Weightlifting</option>
+                        <option value="Other">Other</option>
+                      </select>
+                      <div class="field-error" id="wf-exercise-error"></div>
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="wf-duration">Duration (minutes)</label>
+                      <input type="number" id="wf-duration" name="duration" class="form-control" min="1" step="1" />
+                      <div class="field-error" id="wf-duration-error"></div>
+                    </div>
+                    <div class="form-group">
+                      <label for="wf-steps">Number of steps</label>
+                      <input type="number" id="wf-steps" name="steps" class="form-control" min="0" step="1" />
+                      <div class="field-error" id="wf-steps-error"></div>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="wf-date">Exercise date</label>
+                    <input type="date" id="wf-date" name="exerciseDate" class="form-control" />
+                    <div class="field-error" id="wf-date-error"></div>
+                  </div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Submit Workout</button>
+                    <button type="reset" class="btn btn-ghost" id="wf-clear">Clear</button>
+                    <button type="button" class="btn btn-secondary" id="transferStopwatchBtn">Use Stopwatch Duration</button>
+                  </div>
+                </form>
+
+                <div class="card mt-20" id="workoutSummaryCard" hidden>
+                  <h3 class="card-title">Workout Summary</h3>
+                  <p class="card-subtitle">Task 25 — last submitted workout</p>
+                  <dl class="profile-meta" id="workoutSummary"></dl>
+                </div>
+
+                <div class="mt-20">
+                  <h3 class="card-title">Workout History</h3>
+                  <p class="card-subtitle">Persisted in localStorage · search &amp; delete supported</p>
+                  <div class="form-group">
+                    <label for="historySearch">Filter history</label>
+                    <input type="search" id="historySearch" class="form-control" placeholder="Filter by name or exercise…" />
+                  </div>
+                  <div class="table-wrap">
+                    <table class="data-table">
+                      <thead>
+                        <tr>
+                          <th>Name</th>
+                          <th>Exercise</th>
+                          <th>Duration</th>
+                          <th>Steps</th>
+                          <th>Date</th>
+                          <th></th>
+                        </tr>
+                      </thead>
+                      <tbody id="historyBody"></tbody>
+                    </table>
+                  </div>
+                </div>
+
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 24–26
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  if (!validateWorkoutForm()) return;
+  saveWorkout(buildWorkoutFromForm());
+  updateDashboard();
+});</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== SECTION F: OBJECTS ========== -->
+        <section id="objects" class="page-section" aria-labelledby="objects-title">
+          <div class="section-header">
+            <span class="section-badge">Section F</span>
+            <h1 id="objects-title">Objects &amp; Events</h1>
+            <p>Tasks 27–28 and 30 cover objects, object arrays, and live keyboard search events.</p>
+          </div>
+          <div class="tasks-stack">
+
+            <article class="task-card" id="task-27" data-task="27">
+              <div class="task-card-header">
+                <span class="task-badge">27</span>
+                <div>
+                  <h3>Fitness Profile Object</h3>
+                  <p class="task-requirement">JavaScript fitness profile object with name, age, height, weight, and fitness goal. Editable inputs. Sample data labelled as demonstration data.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <span class="demo-tag">Demonstration data</span>
+                <div class="profile-card mb-16">
+                  <div class="profile-avatar-lg" id="profileInitials">BG</div>
+                  <div class="profile-meta">
+                    <dl id="profileDisplay"></dl>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="pf-name">Name</label>
+                    <input type="text" id="pf-name" class="form-control" />
+                  </div>
+                  <div class="form-group">
+                    <label for="pf-age">Age</label>
+                    <input type="number" id="pf-age" class="form-control" min="16" max="100" />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="pf-height">Height (cm)</label>
+                    <input type="number" id="pf-height" class="form-control" />
+                  </div>
+                  <div class="form-group">
+                    <label for="pf-weight">Weight (kg)</label>
+                    <input type="number" id="pf-weight" class="form-control" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="pf-goal">Fitness goal</label>
+                  <input type="text" id="pf-goal" class="form-control" />
+                </div>
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t27-update">Update Profile</button>
+                  <button type="button" class="btn btn-ghost" id="t27-reset">Restore Demo</button>
+                </div>
+                <div class="result-panel" id="t27-result" data-state="waiting"><div class="result-label">Result</div>Waiting for update</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 27
+const fitnessProfile = {
+  name: "Babak Gasimzade",
+  age: 21,
+  height: 178,
+  weight: 74,
+  fitnessGoal: "Build endurance and consistency"
+};</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-28" data-task="28">
+              <div class="task-card-header">
+                <span class="task-badge">28</span>
+                <div>
+                  <h3>Workout Objects Array</h3>
+                  <p class="task-requirement">Array of three workout objects (activity name, duration, steps, exercise date). Display all properties using for...of as cards or table.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="task-actions">
+                  <button type="button" class="btn btn-primary" id="t28-run">Render Workouts</button>
+                  <button type="button" class="btn btn-ghost" id="t28-reset">Clear</button>
+                </div>
+                <div class="workout-cards mt-16" id="t28-cards"></div>
+                <div class="result-panel" id="t28-result" data-state="waiting"><div class="result-label">Result</div>Waiting for input</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 28
+for (const workout of workoutObjects) {
+  // render workout.activityName, workout.duration, ...
+}</pre>
+                </details>
+              </div>
+            </article>
+
+            <article class="task-card" id="task-30" data-task="30">
+              <div class="task-card-header">
+                <span class="task-badge">30</span>
+                <div>
+                  <h3>Keyboard Event &amp; Live Workout Search</h3>
+                  <p class="task-requirement">Keyboard event showing characters entered in a live search field (keyup). Also use input event for pasted text. Show current text, character count, last pressed key, and filtered results in real time.</p>
+                </div>
+              </div>
+              <div class="task-card-body">
+                <div class="form-group">
+                  <label for="t30-search">Live workout search</label>
+                  <input type="search" id="t30-search" class="form-control" placeholder="Type to filter workouts…" autocomplete="off" />
+                </div>
+                <div class="live-search-panel">
+                  <div class="live-search-stats">
+                    <div class="stat-mini"><div class="value text-mono" id="t30-text" style="font-size:0.95rem;">—</div><div class="label">Current text</div></div>
+                    <div class="stat-mini"><div class="value" id="t30-count">0</div><div class="label">Characters</div></div>
+                    <div class="stat-mini"><div class="value text-mono" id="t30-key" style="font-size:0.95rem;">—</div><div class="label">Last key</div></div>
+                  </div>
+                  <div id="t30-results" class="chip-list"></div>
+                </div>
+                <div class="result-panel" id="t30-result" data-state="waiting"><div class="result-label">Result</div>Start typing to search</div>
+                <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 30
+searchInput.addEventListener("keyup", (e) => {
+  lastKey = e.key;
+  updateLiveSearch(searchInput.value);
+});
+searchInput.addEventListener("input", () => {
+  updateLiveSearch(searchInput.value); // supports paste
+});</pre>
+                </details>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ========== STOPWATCH ========== -->
+        <section id="stopwatch" class="page-section" aria-labelledby="stopwatch-title">
+          <div class="section-header">
+            <span class="section-badge">Section F · Task 29</span>
+            <h1 id="stopwatch-title">Workout Stopwatch</h1>
+            <p>Fully functional stopwatch with Start, Pause, Stop, and Reset. Accurate elapsed time using timestamps.</p>
+          </div>
+
+          <article class="task-card" id="task-29" data-task="29">
+            <div class="task-card-header">
+              <span class="task-badge">29</span>
+              <div>
+                <h3>Workout Stopwatch</h3>
+                <p class="task-requirement">HH:MM:SS display. Start resumes paused sessions. Pause freezes. Stop ends and preserves duration. Reset clears. Prevent multiple intervals. Accurate despite delayed callbacks. Optional transfer to registration form.</p>
+              </div>
+            </div>
+            <div class="task-card-body">
+              <div class="stopwatch-display" id="sw-display" aria-live="polite">00:00:00</div>
+              <p class="stopwatch-status" id="sw-status">Ready</p>
+              <div class="stopwatch-controls">
+                <button type="button" class="btn btn-primary" id="sw-start">Start</button>
+                <button type="button" class="btn btn-secondary" id="sw-pause">Pause</button>
+                <button type="button" class="btn btn-ghost" id="sw-stop">Stop</button>
+                <button type="button" class="btn btn-danger" id="sw-reset">Reset</button>
+                <button type="button" class="btn btn-ghost" id="sw-transfer">Transfer to Form</button>
+              </div>
+              <div class="result-panel mt-16" id="t29-result" data-state="waiting"><div class="result-label">Session</div>Waiting to start</div>
+              <details class="code-toggle"><summary>JavaScript explanation</summary>
+<pre>// TASK 29 — elapsed time via timestamps (not interval counting)
+let startTs = 0, accumulated = 0, intervalId = null;
+function tick() {
+  const elapsed = accumulated + (Date.now() - startTs);
+  display(formatHMS(elapsed));
+}
+function start() {
+  if (intervalId) return; // prevent multiple intervals
+  startTs = Date.now();
+  intervalId = setInterval(tick, 100);
+}</pre>
+              </details>
+            </div>
+          </article>
+        </section>
+
+        <!-- ========== DIRECTORY ========== -->
+        <section id="directory" class="page-section" aria-labelledby="directory-title">
+          <div class="section-header">
+            <span class="section-badge">Examination</span>
+            <h1 id="directory-title">All Examination Tasks</h1>
+            <p>Complete directory of all 30 mandatory tasks with category filters and direct links to implementations.</p>
+          </div>
+
+          <div class="card mb-16">
+            <p><strong id="dirTotalCount">30</strong> tasks implemented and linked · SET C Fitness Activity Tracker</p>
+          </div>
+
+          <div class="filter-bar">
+            <input type="search" id="dirSearch" class="form-control" placeholder="Search tasks…" />
+            <div class="filter-chips" id="dirFilters">
+              <button type="button" class="filter-chip active" data-cat="all">All</button>
+              <button type="button" class="filter-chip" data-cat="strings">Strings</button>
+              <button type="button" class="filter-chip" data-cat="arrays">Arrays</button>
+              <button type="button" class="filter-chip" data-cat="functions">Functions</button>
+              <button type="button" class="filter-chip" data-cat="validation">Validation</button>
+              <button type="button" class="filter-chip" data-cat="forms">Forms</button>
+              <button type="button" class="filter-chip" data-cat="objects">Objects &amp; Events</button>
+            </div>
+          </div>
+          <div class="task-dir-list" id="taskDirectory"></div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="page-section" aria-labelledby="about-title">
+          <div class="section-header">
+            <span class="section-badge">Student</span>
+            <h1 id="about-title">About Student</h1>
+            <p>Personal and examination information for FitTrack.</p>
+          </div>
+
+          <div class="showcase-hero">
+            <div class="profile-card">
+              <div class="profile-avatar-lg">BG</div>
+              <div>
+                <h2>Babak Gasimzade</h2>
+                <p class="text-muted mt-8">Web Technologies · Practical Examination 2026/2027</p>
+                <div class="showcase-meta">
+                  <div class="showcase-meta-item"><span>University</span>Riga Nordic University of Applied Sciences</div>
+                  <div class="showcase-meta-item"><span>Location</span>Riga, Latvia</div>
+                  <div class="showcase-meta-item"><span>Date</span>09 December 2026</div>
+                  <div class="showcase-meta-item"><span>Variant</span>SET C — Fitness Activity Tracker</div>
+                  <div class="showcase-meta-item"><span>Application</span>FitTrack</div>
+                  <div class="showcase-meta-item"><span>Language</span>English</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-2 mt-16">
+            <div class="card">
+              <h3 class="card-title">Assigned Task List</h3>
+              <p class="card-subtitle">All mandatory examination sections</p>
+              <ul class="feature-list">
+                <li>Section A — String Manipulation (Tasks 01–06)</li>
+                <li>Section B — Arrays &amp; Methods (Tasks 07–14)</li>
+                <li>Section C — Functions &amp; Calculations (Tasks 15–19)</li>
+                <li>Section D — Input &amp; Validation (Tasks 20–23)</li>
+                <li>Section E — Forms &amp; Data Handling (Tasks 24–26)</li>
+                <li>Section F — Objects, Time &amp; Events (Tasks 27–30)</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3 class="card-title">Technology Stack</h3>
+              <div class="tech-tags mt-12">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Vanilla JavaScript ES6+</span>
+                <span class="tech-tag">Google Fonts</span>
+                <span class="tech-tag">Inline SVG</span>
+                <span class="tech-tag">localStorage</span>
+              </div>
+              <p class="hint mt-16">Open <code>index.html</code> directly in a browser — no build tools required.</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Confirm modal -->
+  <div class="modal-overlay" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+    <div class="modal">
+      <h3 id="confirmTitle">Confirm</h3>
+      <p id="confirmMessage">Are you sure?</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="confirmCancel">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirmOk">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Deferred scripts (file:// compatible — no ES modules) -->
+  <script defer src="js/strings.js"></script>
+  <script defer src="js/arrays.js"></script>
+  <script defer src="js/calculations.js"></script>
+  <script defer src="js/validation.js"></script>
+  <script defer src="js/workouts.js"></script>
+  <script defer src="js/objects.js"></script>
+  <script defer src="js/stopwatch.js"></script>
+  <script defer src="js/events.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+
+/* Laptop */
+@media (max-width: 1439px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dash-grid-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .week-inputs {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  :root {
+    --sidebar-width: 240px;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .main-area {
+    margin-left: 0;
+  }
+
+  .menu-toggle {
+    display: grid;
+  }
+
+  .topbar-brand {
+    display: block;
+  }
+
+  .back-to-top {
+    left: 24px;
+  }
+
+  .dash-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dash-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .side-by-side {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-dir-item {
+    grid-template-columns: 48px 1fr;
+  }
+
+  .task-dir-item .btn {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .profile-card {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 20px 16px 80px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .topbar {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .topbar-date {
+    display: none;
+  }
+
+  .topbar-search {
+    max-width: none;
+    flex: 1;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-card .stat-value {
+    font-size: 1.35rem;
+  }
+
+  .section-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .welcome-banner {
+    padding: 20px;
+  }
+
+  .welcome-banner h2 {
+    font-size: 1.25rem;
+  }
+
+  .welcome-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .welcome-actions .btn {
+    width: 100%;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .week-inputs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-mini-grid,
+  .live-search-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stopwatch-display {
+    font-size: 2rem;
+  }
+
+  .task-card-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-bar .form-control {
+    max-width: none;
+  }
+
+  .showcase-hero {
+    padding: 24px 18px;
+  }
+
+  .showcase-hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .toast-container {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+  }
+
+  .chart-bars {
+    height: 120px;
+  }
+
+  .profile-meta dl {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .profile-meta dt {
+    margin-top: 8px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 379px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .avatar {
+    display: none;
+  }
+}
